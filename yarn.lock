@@ -29862,6 +29862,13 @@ __metadata:
   languageName: node
   linkType: hard
 
+"detect-europe-js@npm:^0.1.2":
+  version: 0.1.2
+  resolution: "detect-europe-js@npm:0.1.2"
+  checksum: 5a69602302955f50d36dc880ccecb481f24976f2f242aa0b359b5a6477b7e5085bb9bc7bdefdbf3a5bb9fbc3a8e892adda23dc65b9304edac49807caf75446e3
+  languageName: node
+  linkType: hard
+
 "detect-file@npm:^1.0.0":
   version: 1.0.0
   resolution: "detect-file@npm:1.0.0"
@@ -35068,7 +35075,7 @@ fsevents@~2.1.1:
     time-grunt: 2.0.0
     ts-loader: ^8.4.0
     typescript: ^5.2.2
-    ua-parser-js: 1.0.35
+    ua-parser-js: 2.0.11
     underscore: ^1.13.1
     upng-js: 2.1.0
     url-loader: 4.1.1
@@ -35665,7 +35672,7 @@ fsevents@~2.1.1:
     tailwindcss: ^3.0.2
     terser-webpack-plugin: ^5.2.5
     typescript: ^5.2.2
-    ua-parser-js: 1.0.35
+    ua-parser-js: 2.0.11
     uuid: ^9.0.0
     webpack: ^5.84.1
     webpack-dev-server: ^4.6.0
@@ -40356,6 +40363,13 @@ fsevents@~2.1.1:
   dependencies:
     call-bind: ^1.0.2
   checksum: 9508929cf14fdc1afc9d61d723c6e8d34f5e117f0bffda4d97e7a5d88c3a8681f633a74f8e3ad1fe92d5113f9b921dc5ca44356492079612f9a247efbce7032a
+  languageName: node
+  linkType: hard
+
+"is-standalone-pwa@npm:^0.1.1":
+  version: 0.1.1
+  resolution: "is-standalone-pwa@npm:0.1.1"
+  checksum: bbd2ee7cbea985139f66fe8785e7699f52311e9c14d74190659885222b79dd1e8845b02f69b9221a23a2b4b00e8d4bea0a5a2603b2f26cb6d2071d46093ccf84
   languageName: node
   linkType: hard
 
@@ -60465,10 +60479,23 @@ resolve@1.1.7:
   languageName: node
   linkType: hard
 
-"ua-parser-js@npm:1.0.35":
-  version: 1.0.35
-  resolution: "ua-parser-js@npm:1.0.35"
-  checksum: 02370d38a0c8b586f2503d1c3bbba5cbc0b97d407282f9023201a99e4c03eae4357a2800fdf50cf80d73ec25c0b0cc5bfbaa03975b0add4043d6e4c86712c9c1
+"ua-is-frozen@npm:^0.1.2":
+  version: 0.1.2
+  resolution: "ua-is-frozen@npm:0.1.2"
+  checksum: 139c89b175bd4e3aeed2ebd1c972ce078e9507ade5f9d704d4ac0a916b2a5e8ada0bc6f616a8c39415e6b602e967ab172d0c44f0dfe353ce8104139897472f48
+  languageName: node
+  linkType: hard
+
+"ua-parser-js@npm:2.0.11":
+  version: 2.0.11
+  resolution: "ua-parser-js@npm:2.0.11"
+  dependencies:
+    detect-europe-js: ^0.1.2
+    is-standalone-pwa: ^0.1.1
+    ua-is-frozen: ^0.1.2
+  bin:
+    ua-parser-js: script/cli.js
+  checksum: b0f5bbe880689b1d89739b4bb4fa21247af6a58f047be92911720de945fdd68aad4bdadafe1245626b2d53773631c7390925c92c2b7fefc4be091b0e92414e75
   languageName: node
   linkType: hard
 
